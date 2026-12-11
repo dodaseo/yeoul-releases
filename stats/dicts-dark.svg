@@ -8,11 +8,11 @@
 <text x="28" y="70.8" fill="#949DA8" font-size="10" text-anchor="end">20</text>
 <line x1="36" y1="14.0" x2="656" y2="14.0" stroke="#262A31" stroke-width="1"/>
 <text x="28" y="17.5" fill="#949DA8" font-size="10" text-anchor="end">30</text>
-<polyline points="36.0,88.7 65.5,62.0 95.0,62.0 124.6,62.0 154.1,62.0 183.6,62.0 213.1,62.0 242.7,62.0 272.2,62.0 301.7,62.0 331.2,62.0 360.8,62.0 390.3,30.0 419.8,30.0 449.3,30.0 478.9,30.0 508.4,30.0 537.9,30.0 567.4,30.0 597.0,30.0 626.5,30.0 656.0,30.0" fill="none" stroke="#7BE0D3" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="36.0,88.7 64.2,62.0 92.4,62.0 120.5,62.0 148.7,62.0 176.9,62.0 205.1,62.0 233.3,62.0 261.5,62.0 289.6,62.0 317.8,62.0 346.0,62.0 374.2,30.0 402.4,30.0 430.5,30.0 458.7,30.0 486.9,30.0 515.1,30.0 543.3,30.0 571.5,30.0 599.6,30.0 627.8,30.0 656.0,30.0" fill="none" stroke="#7BE0D3" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="656.0" cy="30.0" r="2.6" fill="#7BE0D3"/>
 <text x="664.0" y="34.0" fill="#7BE0D3" font-size="12" font-weight="600">사전 팩 27</text>
 <text x="36.0" y="192" fill="#949DA8" font-size="10" text-anchor="start">11.19</text>
-<text x="360.8" y="192" fill="#949DA8" font-size="10" text-anchor="middle">11.30</text>
-<text x="656.0" y="192" fill="#949DA8" font-size="10" text-anchor="end">12.10</text>
+<text x="346.0" y="192" fill="#949DA8" font-size="10" text-anchor="middle">11.30</text>
+<text x="656.0" y="192" fill="#949DA8" font-size="10" text-anchor="end">12.11</text>
 </g>
 </svg>
