@@ -145,7 +145,7 @@
 <!-- DL-STATS:START -->
 <!-- 이 블록은 .github/workflows/dl-stats.yml 이 매일 생성합니다. 직접 고치지 마세요. -->
 
-최신 기록 **2026-12-29** · 앱 누적 **54건** (설치 34 · 압축판 20) · 오프라인 사전 팩 **27건**
+최신 기록 **2026-12-30** · 앱 누적 **55건** (설치 35 · 압축판 20) · 오프라인 사전 팩 **27건**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="stats/downloads-dark.svg">
